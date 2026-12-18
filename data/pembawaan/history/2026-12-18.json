@@ -1,0 +1,643 @@
+{
+  "riders": [],
+  "orders": [],
+  "trips": {
+    "trip1": {
+      "schedule": [
+        {
+          "zone": "PPB-A-01",
+          "riders": [
+            {
+              "name": "[1353049] ERVIN UBAIDILLAH",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 49 | Non-Bulky: 46 | Bulky: 3",
+          "data": {
+            "total": 49,
+            "nonBulky": 46,
+            "bulky": 3
+          }
+        },
+        {
+          "zone": "PPB-A-02",
+          "riders": [
+            {
+              "name": "[457770] LIFI ASEP SUTENDI",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 41 | Non-Bulky: 41 | Bulky: 0",
+          "data": {
+            "total": 41,
+            "nonBulky": 41,
+            "bulky": 0
+          }
+        },
+        {
+          "zone": "PPB-A-03",
+          "riders": [
+            {
+              "name": "[1191220] GUNTUR EHTIYAR",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 50 | Non-Bulky: 48 | Bulky: 2",
+          "data": {
+            "total": 50,
+            "nonBulky": 48,
+            "bulky": 2
+          }
+        },
+        {
+          "zone": "PPB-A-04",
+          "riders": [
+            {
+              "name": "[1189067] MASUDI",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 46 | Non-Bulky: 44 | Bulky: 2",
+          "data": {
+            "total": 46,
+            "nonBulky": 44,
+            "bulky": 2
+          }
+        },
+        {
+          "zone": "PPB-A-05",
+          "riders": [
+            {
+              "name": "[1207638] RANGGA ADI SAPUTRA",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 54 | Non-Bulky: 50 | Bulky: 4 | Perbantuan 4WH: [1060807] JEFRI KURNIAWAN",
+          "data": {
+            "total": 54,
+            "nonBulky": 50,
+            "bulky": 4
+          }
+        },
+        {
+          "zone": "PPB-A-06",
+          "riders": [
+            {
+              "name": "[1100475] AGIM HENRI ARDANI",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 32 | Non-Bulky: 31 | Bulky: 1",
+          "data": {
+            "total": 32,
+            "nonBulky": 31,
+            "bulky": 1
+          }
+        },
+        {
+          "zone": "PPB-A-07",
+          "riders": [
+            {
+              "name": "[1241227] RIZKY WAHYU WIJAYA",
+              "contractType": "Mitra",
+              "vehicleType": "4WH"
+            }
+          ],
+          "catatan": "STD: 44 | Non-Bulky: 40 | Bulky: 4 | Perbantuan 4WH: [1241227] RIZKY WAHYU WIJAYA",
+          "data": {
+            "total": 44,
+            "nonBulky": 40,
+            "bulky": 4
+          }
+        },
+        {
+          "zone": "PPB-A-08",
+          "riders": [
+            {
+              "name": "[893812] FAJAR OKI SETIAWAN",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 41 | Non-Bulky: 38 | Bulky: 3",
+          "data": {
+            "total": 41,
+            "nonBulky": 38,
+            "bulky": 3
+          }
+        },
+        {
+          "zone": "PPB-A-09",
+          "riders": [
+            {
+              "name": "[1102568] ADE EKA KHOIRU SEPTIYAN",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 70 | Non-Bulky: 63 | Bulky: 7 | Perbantuan 4WH: [1035623] EKO SANTOSO HASAN",
+          "data": {
+            "total": 70,
+            "nonBulky": 63,
+            "bulky": 7
+          }
+        },
+        {
+          "zone": "PPB-A-10 ATAS",
+          "riders": [
+            {
+              "name": "[1392965] AKMAL ANDROMEDA",
+              "contractType": "Mitra",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 58 | Non-Bulky: 56 | Bulky: 2 | Perbantuan 4WH: [1207875] AJI NUGROHO",
+          "data": {
+            "total": 58,
+            "nonBulky": 56,
+            "bulky": 2
+          }
+        },
+        {
+          "zone": "PPB-A-10 TENGAH",
+          "riders": [
+            {
+              "name": "[1106350] ABDUL MALIK",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 0 | Non-Bulky: 0 | Bulky: 0",
+          "data": {
+            "total": 0,
+            "nonBulky": 0,
+            "bulky": 0
+          }
+        },
+        {
+          "zone": "PPB-A-10 BAWAH",
+          "riders": [
+            {
+              "name": "[594188] MAHARIF",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 0 | Non-Bulky: 0 | Bulky: 0",
+          "data": {
+            "total": 0,
+            "nonBulky": 0,
+            "bulky": 0
+          }
+        },
+        {
+          "zone": "PPB-A-11",
+          "riders": [
+            {
+              "name": "[1380062] SURYANA",
+              "contractType": "Mitra",
+              "vehicleType": "4WH"
+            }
+          ],
+          "catatan": "STD: 34 | Non-Bulky: 32 | Bulky: 2 | Perbantuan 4WH: [1380062] SURYANA",
+          "data": {
+            "total": 34,
+            "nonBulky": 32,
+            "bulky": 2
+          }
+        }
+      ]
+    },
+    "trip2": {
+      "schedule": [
+        {
+          "zone": "PPB-A-01",
+          "riders": [
+            {
+              "name": "[1353049] ERVIN UBAIDILLAH",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 49 | Non-Bulky: 46 | Bulky: 3",
+          "data": {
+            "total": 49,
+            "nonBulky": 46,
+            "bulky": 3
+          }
+        },
+        {
+          "zone": "PPB-A-02",
+          "riders": [
+            {
+              "name": "[457770] LIFI ASEP SUTENDI",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 41 | Non-Bulky: 41 | Bulky: 0",
+          "data": {
+            "total": 41,
+            "nonBulky": 41,
+            "bulky": 0
+          }
+        },
+        {
+          "zone": "PPB-A-03",
+          "riders": [
+            {
+              "name": "[1191220] GUNTUR EHTIYAR",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 50 | Non-Bulky: 48 | Bulky: 2",
+          "data": {
+            "total": 50,
+            "nonBulky": 48,
+            "bulky": 2
+          }
+        },
+        {
+          "zone": "PPB-A-04",
+          "riders": [
+            {
+              "name": "[1189067] MASUDI",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 46 | Non-Bulky: 44 | Bulky: 2",
+          "data": {
+            "total": 46,
+            "nonBulky": 44,
+            "bulky": 2
+          }
+        },
+        {
+          "zone": "PPB-A-05",
+          "riders": [
+            {
+              "name": "[1207638] RANGGA ADI SAPUTRA",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 54 | Non-Bulky: 50 | Bulky: 4 | Perbantuan 4WH: [1060807] JEFRI KURNIAWAN",
+          "data": {
+            "total": 54,
+            "nonBulky": 50,
+            "bulky": 4
+          }
+        },
+        {
+          "zone": "PPB-A-06",
+          "riders": [
+            {
+              "name": "[1100475] AGIM HENRI ARDANI",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 32 | Non-Bulky: 31 | Bulky: 1",
+          "data": {
+            "total": 32,
+            "nonBulky": 31,
+            "bulky": 1
+          }
+        },
+        {
+          "zone": "PPB-A-07",
+          "riders": [
+            {
+              "name": "[1241227] RIZKY WAHYU WIJAYA",
+              "contractType": "Mitra",
+              "vehicleType": "4WH"
+            }
+          ],
+          "catatan": "STD: 44 | Non-Bulky: 40 | Bulky: 4 | Perbantuan 4WH: [1241227] RIZKY WAHYU WIJAYA",
+          "data": {
+            "total": 44,
+            "nonBulky": 40,
+            "bulky": 4
+          }
+        },
+        {
+          "zone": "PPB-A-08",
+          "riders": [
+            {
+              "name": "[893812] FAJAR OKI SETIAWAN",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 41 | Non-Bulky: 38 | Bulky: 3",
+          "data": {
+            "total": 41,
+            "nonBulky": 38,
+            "bulky": 3
+          }
+        },
+        {
+          "zone": "PPB-A-09",
+          "riders": [
+            {
+              "name": "[1102568] ADE EKA KHOIRU SEPTIYAN",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 70 | Non-Bulky: 63 | Bulky: 7 | Perbantuan 4WH: [1035623] EKO SANTOSO HASAN",
+          "data": {
+            "total": 70,
+            "nonBulky": 63,
+            "bulky": 7
+          }
+        },
+        {
+          "zone": "PPB-A-10 ATAS",
+          "riders": [
+            {
+              "name": "[1392965] AKMAL ANDROMEDA",
+              "contractType": "Mitra",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 58 | Non-Bulky: 56 | Bulky: 2 | Perbantuan 4WH: [1207875] AJI NUGROHO",
+          "data": {
+            "total": 58,
+            "nonBulky": 56,
+            "bulky": 2
+          }
+        },
+        {
+          "zone": "PPB-A-10 TENGAH",
+          "riders": [
+            {
+              "name": "[1106350] ABDUL MALIK",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 0 | Non-Bulky: 0 | Bulky: 0",
+          "data": {
+            "total": 0,
+            "nonBulky": 0,
+            "bulky": 0
+          }
+        },
+        {
+          "zone": "PPB-A-10 BAWAH",
+          "riders": [
+            {
+              "name": "[594188] MAHARIF",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 0 | Non-Bulky: 0 | Bulky: 0",
+          "data": {
+            "total": 0,
+            "nonBulky": 0,
+            "bulky": 0
+          }
+        },
+        {
+          "zone": "PPB-A-11",
+          "riders": [
+            {
+              "name": "[1380062] SURYANA",
+              "contractType": "Mitra",
+              "vehicleType": "4WH"
+            }
+          ],
+          "catatan": "STD: 34 | Non-Bulky: 32 | Bulky: 2 | Perbantuan 4WH: [1380062] SURYANA",
+          "data": {
+            "total": 34,
+            "nonBulky": 32,
+            "bulky": 2
+          }
+        }
+      ]
+    },
+    "trip3": {
+      "schedule": [
+        {
+          "zone": "PPB-A-01",
+          "riders": [
+            {
+              "name": "[1353049] ERVIN UBAIDILLAH",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 49 | Non-Bulky: 46 | Bulky: 3",
+          "data": {
+            "total": 49,
+            "nonBulky": 46,
+            "bulky": 3
+          }
+        },
+        {
+          "zone": "PPB-A-02",
+          "riders": [
+            {
+              "name": "[457770] LIFI ASEP SUTENDI",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 41 | Non-Bulky: 41 | Bulky: 0",
+          "data": {
+            "total": 41,
+            "nonBulky": 41,
+            "bulky": 0
+          }
+        },
+        {
+          "zone": "PPB-A-03",
+          "riders": [
+            {
+              "name": "[1191220] GUNTUR EHTIYAR",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 50 | Non-Bulky: 48 | Bulky: 2",
+          "data": {
+            "total": 50,
+            "nonBulky": 48,
+            "bulky": 2
+          }
+        },
+        {
+          "zone": "PPB-A-04",
+          "riders": [
+            {
+              "name": "[1189067] MASUDI",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 46 | Non-Bulky: 44 | Bulky: 2",
+          "data": {
+            "total": 46,
+            "nonBulky": 44,
+            "bulky": 2
+          }
+        },
+        {
+          "zone": "PPB-A-05",
+          "riders": [
+            {
+              "name": "[1207638] RANGGA ADI SAPUTRA",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 54 | Non-Bulky: 50 | Bulky: 4 | Perbantuan 4WH: [1060807] JEFRI KURNIAWAN",
+          "data": {
+            "total": 54,
+            "nonBulky": 50,
+            "bulky": 4
+          }
+        },
+        {
+          "zone": "PPB-A-06",
+          "riders": [
+            {
+              "name": "[1100475] AGIM HENRI ARDANI",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 32 | Non-Bulky: 31 | Bulky: 1",
+          "data": {
+            "total": 32,
+            "nonBulky": 31,
+            "bulky": 1
+          }
+        },
+        {
+          "zone": "PPB-A-07",
+          "riders": [
+            {
+              "name": "[1241227] RIZKY WAHYU WIJAYA",
+              "contractType": "Mitra",
+              "vehicleType": "4WH"
+            }
+          ],
+          "catatan": "STD: 44 | Non-Bulky: 40 | Bulky: 4 | Perbantuan 4WH: [1241227] RIZKY WAHYU WIJAYA",
+          "data": {
+            "total": 44,
+            "nonBulky": 40,
+            "bulky": 4
+          }
+        },
+        {
+          "zone": "PPB-A-08",
+          "riders": [
+            {
+              "name": "[893812] FAJAR OKI SETIAWAN",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 41 | Non-Bulky: 38 | Bulky: 3",
+          "data": {
+            "total": 41,
+            "nonBulky": 38,
+            "bulky": 3
+          }
+        },
+        {
+          "zone": "PPB-A-09",
+          "riders": [
+            {
+              "name": "[1102568] ADE EKA KHOIRU SEPTIYAN",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 70 | Non-Bulky: 63 | Bulky: 7 | Perbantuan 4WH: [1035623] EKO SANTOSO HASAN",
+          "data": {
+            "total": 70,
+            "nonBulky": 63,
+            "bulky": 7
+          }
+        },
+        {
+          "zone": "PPB-A-10 ATAS",
+          "riders": [
+            {
+              "name": "[1392965] AKMAL ANDROMEDA",
+              "contractType": "Mitra",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 58 | Non-Bulky: 56 | Bulky: 2 | Perbantuan 4WH: [1207875] AJI NUGROHO",
+          "data": {
+            "total": 58,
+            "nonBulky": 56,
+            "bulky": 2
+          }
+        },
+        {
+          "zone": "PPB-A-10 TENGAH",
+          "riders": [
+            {
+              "name": "[1106350] ABDUL MALIK",
+              "contractType": "Kurir Plus",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 0 | Non-Bulky: 0 | Bulky: 0",
+          "data": {
+            "total": 0,
+            "nonBulky": 0,
+            "bulky": 0
+          }
+        },
+        {
+          "zone": "PPB-A-10 BAWAH",
+          "riders": [
+            {
+              "name": "[594188] MAHARIF",
+              "contractType": "Dedicated",
+              "vehicleType": "2WH"
+            }
+          ],
+          "catatan": "STD: 0 | Non-Bulky: 0 | Bulky: 0",
+          "data": {
+            "total": 0,
+            "nonBulky": 0,
+            "bulky": 0
+          }
+        },
+        {
+          "zone": "PPB-A-11",
+          "riders": [
+            {
+              "name": "[1380062] SURYANA",
+              "contractType": "Mitra",
+              "vehicleType": "4WH"
+            }
+          ],
+          "catatan": "STD: 34 | Non-Bulky: 32 | Bulky: 2 | Perbantuan 4WH: [1380062] SURYANA",
+          "data": {
+            "total": 34,
+            "nonBulky": 32,
+            "bulky": 2
+          }
+        }
+      ]
+    }
+  },
+  "lastImport": "2026-12-18T06:14:46.091Z"
+}
