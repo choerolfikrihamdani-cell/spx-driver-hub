@@ -1,5 +1,4 @@
 Tanggal,Nomor_Resi,Nama_Kurir,Driver_ID,Record_Ke,Status_AWB_QR,Status_GeoLoc,Status_Proof_Contact,Keputusan_Validasi,Sudah_Direport_Ke_Kurir,Waktu_Report_Terakhir
-"2026-12-19","TEST123","ABC","D1","2","OK","OK","OK","VALID","TIDAK",""
 "2026-12-19","SPXID06332284166C","AMAT SUTOMO","1054791","1","-","-","-","VALID","YA","23:47:08"
 "2026-12-19","SPXID06540488925C","SUJARWANTO","1297004","1","-","-","-","VALID","TIDAK",""
 "2026-12-19","SPXID06811400795C","LOVY TAUFAN WAHYU UTAMA","710119","1","-","-","-","VALID","TIDAK",""
