@@ -1,0 +1,237 @@
+Tanggal,Nomor_Resi,Nama_Kurir,Driver_ID,Record_Ke,Status_AWB_QR,Status_GeoLoc,Status_Proof_Contact,Keputusan_Validasi,Sudah_Direport_Ke_Kurir,Waktu_Report_Terakhir
+"2026-12-26","ID2675407795263","ABDUL MALIK","1106350","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06029706167C","AGIM HENRI ARDANI","1100475","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06075787256C","AMAT SUTOMO","1054791","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06081987348C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06102351844C","RANGGA ADI SAPUTRA","1207638","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06102477656C","ABDUL MALIK","1106350","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06181477531C","AJI NUGROHO","1207875","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06208010222C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06219235726C","ADE EKA KHOIRU SEPTIYAN","1102568","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06219791316C","AMAT SUTOMO","1054791","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06296455931C","ADE EKA KHOIRU SEPTIYAN","1102568","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06304509777C","ADE EKA KHOIRU SEPTIYAN","1102568","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06316851655C","RANGGA ADI SAPUTRA","1207638","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06323614940C","ABDUL MALIK","1106350","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06337183227C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06337697723C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06340909371C","AMAT SUTOMO","1054791","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06356061797C","ABDUL MALIK","1106350","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06361246287C","ABDUL MALIK","1106350","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06376778677C","ADE EKA KHOIRU SEPTIYAN","1102568","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06384871195C","SUJARWANTO","1297004","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06388647200C","MAHARIF","594188","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06407050909C","ADE EKA KHOIRU SEPTIYAN","1102568","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06422410311C","AHMAD KHOZIN","646598","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06426145287C","MUHAMAD RIDUAN","1291606","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06432453987C","RIAN ADI PRATAMA","1455311","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06433375043C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06474890248C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06521924168C","RANGGA ADI SAPUTRA","1207638","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06568709352C","ABDUL MALIK","1106350","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06582981910C","AMAT SUTOMO","1054791","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06584481898C","MAHARIF","594188","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06585534932C","ABDUL MALIK","1106350","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06586765728C","RIZKY WAHYU WIJAYA","1241227","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06596897009C","AKMAL ANDROMEDA","1392965","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06664449221C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06704633235C","SIGIT NUGROHO","829762","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06706867278C","RANGGA ADI SAPUTRA","1207638","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06744575142C","ABDUL MALIK","1106350","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06748702828C","MUHAMAD RIDUAN","1291606","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06777169462C","AFIF NALA NIAM","1207637","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06791085653C","EKO SANTOSO HASAN","1035623","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06803570741C","MASUDI","1189067","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06807565158C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06823247699C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06854435145C","AFIF NALA NIAM","1207637","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06881883078C","ADE EKA KHOIRU SEPTIYAN","1102568","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06888741280C","RANGGA ADI SAPUTRA","1207638","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06904127314C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06911984583C","ABDUL MALIK","1106350","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06922771672C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06928906186C","LOVY TAUFAN WAHYU UTAMA","710119","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06958064239C","ADE DWIKI IMAM SYAFII","1194512","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06970198181C","RIAN ADI PRATAMA","1455311","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06975780155C","RANGGA ADI SAPUTRA","1207638","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06979491474C","AMAT SUTOMO","1054791","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06983618383C","AMAT SUTOMO","1054791","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06984479778C","AFIF NALA NIAM","1207637","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-26","SPXID06986298929C","ADE EKA KHOIRU SEPTIYAN","1102568","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
