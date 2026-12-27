@@ -1,0 +1,17 @@
+Tanggal,Nomor_Resi,Nama_Kurir,Driver_ID,Record_Ke,Status_AWB_QR,Status_GeoLoc,Status_Proof_Contact,Keputusan_Validasi,Sudah_Direport_Ke_Kurir,Waktu_Report_Terakhir
+"2026-12-27","SPXID06014907997C","AKMAL ANDROMEDA","1392965","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-27","SPXID06029706167C","AGIM HENRI ARDANI","1100475","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-27","SPXID06071888040C","ANDRI SETIAWAN","1454154","0","-","-","-","ERROR | ERROR: Locator.wait_for: Timeout 12000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
+"2026-12-27","SPXID06089987014C","WAHYU AJI","1458104","0","-","-","-","ERROR | ERROR: Locator.wait_for: Target page, context or browser has been closed
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Mohon masukan"").first to be visible
+","TIDAK",""
